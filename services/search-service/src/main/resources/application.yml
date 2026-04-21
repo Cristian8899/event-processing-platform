@@ -1,0 +1,9 @@
+server:
+  port: 8084
+
+elasticsearch:
+  url: http://localhost:9200
+
+jwt:
+  secret: my-super-secret-jwt-key-2026-auth-service
+  expiration: 3600000
